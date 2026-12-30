@@ -1,6 +1,6 @@
 AllCops:
   NewCops: enable
-  TargetRubyVersion: 4.0.3
+  TargetRubyVersion: 4.0.7
 Style/Documentation:
   Enabled: false
-  
+
